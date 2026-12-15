@@ -1,12 +1,4 @@
-,?????? AVISO IMPORTANTE  ??????,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,HOMOLOGACION DE FECHA EXDATE A LA DE MERCADO DE ORIGEN,,,,,,,
-,Clave de Emisora,Serie,Operaciones con Liquidación Especial,,,,,
-,,,14 de diciembre,,,,,
-,TCHI,*,24hrs,,,,,
-,,,,,,,,
-Fecha de Actualización,11122026,,,,,,,
+Fecha de Actualización,14122026,,,,,,,
 T.V.,Emisora,Serie,ISIN,Mercado Principal,Mercado Susceptible a liquidar,Periodo de liquidación,Custodio,Fecha de Incorporación 
 0,CREAL,*,MX00CR000000,México,México,T+1,INDEVAL,05/27/2024
 0,FINDEP,*,MX00FI050003,México,México,T+1,INDEVAL,05/27/2024
@@ -6624,3 +6616,6 @@ WA,TSM806R,BS005,MXWATS3H0013,Mexico,Mexico,T+1,INDEVAL,12/10/2026
 1I,DCSHMX,N,IE000WO94KZ4,Irlanda,Irlanda,T+2,EUROCLEAR BANK,12/11/2026
 WA,MIC712L,BC030,MXWAMI1Y0036,Mexico,Mexico,T+1,INDEVAL,12/11/2026
 WA,NVD706R,BC189,MXWANV4L0039,Mexico,Mexico,T+1,INDEVAL,12/11/2026
+WA,SOX112R,BC176,MXWASO2V0009,Mexico,Mexico,T+1,INDEVAL,12/14/2026
+WA,GOL712L,BC107,MXWAGO4T0014,Mexico,Mexico,T+1,INDEVAL,12/14/2026
+WA,INT712L,CT007,MXWAIN4W0009,Mexico,Mexico,T+1,INDEVAL,12/14/2026
