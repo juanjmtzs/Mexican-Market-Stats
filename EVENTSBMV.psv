@@ -451,6 +451,7 @@ BOLSA|14/02/2023|21:32|Acuerdos del Consejo de Administración|
 BOLSA|15/02/2022|17:36|Acuerdos del Consejo de Administración|
 BOLSA|15/12/2023|17:01|Aclaración sobre el Volumen de Operaciones del día de hoy|
 BOLSA|15/12/2025|18:20|Aclaración sobre el Volumen de Operaciones del día de hoy.|
+BOLSA|16/12/2026|11:17|Renuncia de un integrante del Consejo de Administración.|
 BOLSA|17/03/2023|17:40|Aclaración sobre el Volumen de Operaciones del día de hoy|
 BOLSA|17/11/2021|17:12|BMV se incorpora a la muestra del Índice Dow Jones Sustainability MILA Pacific Alliance|
 BOLSA|18/04/2023|16:30|Ratificación anual del Despacho de Auditoría Externa de la Sociedad y de sus empresas filiales|
@@ -998,6 +999,7 @@ CTAXTEL|15/12/2026|14:57|CONTROLADORA AXTEL INFORMA SOBRE EL INCREMENTO EN EL PR
 CTAXTEL|16/06/2023|06:31|PREPAGO TOTAL NOTAS SENIOR AXTEL|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1289710_1.pdf
 CTAXTEL|16/08/2023|12:18|MOVIMIENTOS INUSITADOS VALORES CTA|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1303966_1.pdf
 CTAXTEL|16/12/2024|15:03|AXTEL ANUNCIA PREPAGO PARCIAL  DE CRÉDITO BANCARIO|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1426806_1.pdf
+CTAXTEL|16/12/2026|10:58|Opinión del Consejo de Administración respecto  a la Oferta Pública Forzosa de Adquisición por las acciones de  Controladora Axtel, S.A.B. de C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1612552_1.pdf
 CTAXTEL|17/10/2024|14:05|Axtel reporta resultados del tercer trimestre 2024|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1412606_1.pdf
 CTAXTEL|18/03/2025|16:35|ASAMBLEA ORDINARIA ANUAL DE ACCIONISTAS|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1449341_1.pdf
 CTAXTEL|18/07/2024|14:04|CONTROLADORA REPORTE RESULTADOS 2T24|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1392455_1.pdf
@@ -1260,6 +1262,7 @@ FINAMEX|15/12/2022|21:57|HR Ratings calificación|https://www.bmv.com.mx/docs-pu
 FINAMEX|16/08/2023|16:12|Fitch Afirma Calificación de Finamex en ´A-(mex)´; Perspectiva Estable|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1304060_1.pdf
 FINAMEX|16/08/2023|16:39|Fitch Afirma Calificación de Finamex en 'A-(mex)'; Perspectiva Estable|	https://www.bmv.com.mx/docs-pub/eventoca/eventoca_1304076_1.pdf
 FINAMEX|16/12/2024|21:25|Cambios en la Estructura Accionaria|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1426908_1.pdf
+FINAMEX|16/12/2026|17:23|HR Ratings ratificó las calificaciones de HR A+ con Perspectiva Estable y de HR2 para Finamex|	https://www.bmv.com.mx/docs-pub/eventoca/eventoca_1612867_1.pdf
 FINAMEX|18/06/2025|14:22|Movimientos inusitados en la negociación de FINAMEX O|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1473156_1.pdf
 FINAMEX|18/12/2025|17:19|HR Ratings ratificó las calificaciones de HR A+, modificando la Perspectiva de Negativa a Estable, y de HR2 para Finamex|	https://www.bmv.com.mx/docs-pub/eventoca/eventoca_1517094_1.pdf
 FINAMEX|19/02/2026|11:26|Movimientos inusitados en la negociación de FINAMEX O|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1535087_1.pdf
@@ -1546,6 +1549,86 @@ GCC|25/11/2022|15:54|GCC INFORMA REENVÍO DE INFORMACIÓN|https://www.bmv.com.mx
 GCC|30/03/2022|12:29|AVISO DE RETIRO DE DIRECTIVO RELEVANTE|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1176187_1.pdf
 GCC|30/05/2024|13:08|GCC PRESENTA SU PRIMER REPORTE INTEGRADO|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1378726_1.pdf
 GCC||||
+GFAMSA|01/02/2023|16:42|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1252228_1.pdf
+GFAMSA|01/02/2023|18:32|GRUPO FAMSA ANUNCIA CAMBIOS EN SU GOBIERNO CORPORATIVO|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1252328_1.pdf
+GFAMSA|01/03/2023|12:38|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1259242_1.pdf
+GFAMSA|01/04/2022|13:34|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1177080_1.pdf
+GFAMSA|01/11/2022|14:45|GRUPO FAMSA ANUNCIA CAMBIOS EN SU GOBIERNO CORPORATIVO|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1230241_1.pdf
+GFAMSA|02/02/2022|09:24|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1162263_1.pdf
+GFAMSA|02/12/2022|18:57|GRUPO FAMSA INFORMA|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1237965_1.pdf
+GFAMSA|03/04/2023|09:19|MOVIMIENTOS INUSITADOS EN LA NEGOCIACIÓN DE LOS VALORES|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1267907_1.pdf
+GFAMSA|03/06/2022|18:54|Grupo Famsa Informa|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1196198_1.pdf
+GFAMSA|03/08/2022|18:37|GRUPO FAMSA ANUNCIA LA RESOLUCIÓN FAVORABLE DE SU SUBSIDIARIA FAMSA MÉXICO RESPECTO A SU CONVENIO CONCURSAL|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1210908_1.pdf
+GFAMSA|04/04/2023|09:32|MOVIMIENTOS INUSITADOS EN LA NEGOCIACIÓN DE LOS VALORES|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1268475_1.pdf
+GFAMSA|05/01/2023|19:26|GRUPO FAMSA INFORMA|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1246685_1.pdf
+GFAMSA|06/01/2022|13:19|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1155471_1.pdf
+GFAMSA|06/03/2023|09:07|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1260481_1.pdf
+GFAMSA|07/01/2022|14:36|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1155834_1.pdf
+GFAMSA|07/03/2023|08:50|MOVIMIENTOS INUSITADOS EN LA NEGOCIACIÓN DE LOS VALORES|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1260712_1.pdf
+GFAMSA|08/02/2022|10:58|GRUPO FAMSA ANUNCIA LA RESOLUCIÓN FAVORABLE DE  SU CONVENIO CONCURSAL|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1163447_1.pdf
+GFAMSA|08/03/2023|09:30|MOVIMIENTOS INUSITADOS EN LA NEGOCIACIÓN DE LOS VALORES|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1261181_1.pdf
+GFAMSA|09/02/2022|08:54|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1163818_1.pdf
+GFAMSA|09/02/2023|13:12|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1253843_1.pdf
+GFAMSA|09/03/2023|09:10|MOVIMIENTOS INUSITADOS EN LA NEGOCIACIÓN DE LOS VALORES|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1261454_1.pdf
+GFAMSA|09/12/2022|10:25|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1239767_1.pdf
+GFAMSA|10/01/2023|17:53|Grupo Famsa Informa|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1247398_1.pdf
+GFAMSA|10/02/2023|11:41|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1254053_1.pdf
+GFAMSA|10/03/2023|08:56|MOVIMIENTOS INUSITADOS EN LA NEGOCIACIÓN DE LOS VALORES|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1261812_1.pdf
+GFAMSA|10/03/2023|16:09|CAMBIOS EN GOBIERNO CORPORATIVO|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1262060_1.pdf
+GFAMSA|10/04/2023|11:54|MOVIMIENTOS INUSITADOS EN LA NEGOCIACIÓN DE LOS VALORES|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1269297_1.pdf
+GFAMSA|11/01/2023|16:31|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1247573_1.pdf
+GFAMSA|12/01/2022|16:54|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1156957_1.pdf
+GFAMSA|12/01/2023|10:02|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1247683_1.pdf
+GFAMSA|12/04/2023|09:50|MOVIMIENTOS INUSITADOS EN EL MERCADO RELATIVOS AL PRECIO O VOLUMEN  DE OPERACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL  DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1270255_1.pdf
+GFAMSA|13/01/2022|15:18|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1157440_1.pdf
+GFAMSA|13/01/2023|17:07|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1248164_1.pdf
+GFAMSA|14/01/2022|10:19|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1157633_1.pdf
+GFAMSA|14/03/2023|10:05|MOVIMIENTOS INUSITADOS EN LA NEGOCIACIÓN DE LOS VALORES|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1262608_1.pdf
+GFAMSA|15/02/2023|13:20|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1255179_1.pdf
+GFAMSA|15/03/2022|10:22|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1172333_1.pdf
+GFAMSA|15/03/2023|14:34|MOVIMIENTOS INUSITADOS EN LA NEGOCIACIÓN DE LOS VALORES|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1262990_1.pdf
+GFAMSA|16/02/2023|10:29|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1255386_1.pdf
+GFAMSA|16/03/2023|08:56|MOVIMIENTOS INUSITADOS EN LA NEGOCIACIÓN DE LOS VALORES|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1263171_1.pdf
+GFAMSA|16/11/2022|21:03|Grupo Famsa Informa|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1233334_1.pdf
+GFAMSA|17/01/2022|09:02|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1157844_1.pdf
+GFAMSA|17/02/2022|10:38|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1165447_1.pdf
+GFAMSA|17/02/2023|17:07|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1255929_1.pdf
+GFAMSA|17/05/2022|19:29|GRUPO FAMSA ANUNCIA MODIFICACIONES EN SU COMPOSICION ACCIONARIA|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1191422_1.pdf
+GFAMSA|18/01/2022|10:41|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1158356_1.pdf
+GFAMSA|18/01/2023|12:59|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE  GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1248943_1.pdf
+GFAMSA|19/01/2022|11:27|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1158812_1.pdf
+GFAMSA|19/01/2023|10:39|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE  GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1249250_1.pdf
+GFAMSA|20/12/2021|12:37|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1151246_1.pdf
+GFAMSA|21/02/2023|09:42|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1256319_1.pdf
+GFAMSA|21/03/2023|13:39|MOVIMIENTOS INUSITADOS EN LA NEGOCIACIÓN DE LOS VALORES|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1264354_1.pdf
+GFAMSA|22/02/2022|12:09|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1166351_1.pdf
+GFAMSA|22/02/2023|11:44|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1256817_1.pdf
+GFAMSA|22/03/2022|14:40|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1173860_1.pdf
+GFAMSA|23/01/2023|11:00|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE  GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1249928_1.pdf
+GFAMSA|23/05/2022|18:44|DICTAMEN DE AUDITOR EXTERNO CON SALVEDAD|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1192945_1.pdf
+GFAMSA|24/01/2023|09:44|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE  GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1250165_1.pdf
+GFAMSA|24/01/2023|21:59|GRUPO FAMSA ANUNCIA CAMBIOS EN SU GOBIERNO CORPORATIVO|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1250405_1.pdf
+GFAMSA|24/02/2023|09:56|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1257750_1.pdf
+GFAMSA|24/03/2023|16:21|GRUPO FAMSA NFORMA|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1265804_1.pdf
+GFAMSA|24/04/2023|09:14|MOVIMIENTOS INUSITADOS EN EL MERCADO RELATIVOS AL PRECIO O VOLUMEN  DE OPERACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL  DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1272900_1.pdf
+GFAMSA|25/01/2023|08:58|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE  GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1250422_1.pdf
+GFAMSA|25/03/2022|13:56|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1175332_1.pdf
+GFAMSA|26/01/2022|10:19|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1160377_1.pdf
+GFAMSA|26/01/2023|11:17|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE  GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1250747_1.pdf
+GFAMSA|26/04/2023|13:05|MOVIMIENTOS INUSITADOS EN EL MERCADO RELATIVOS AL PRECIO O VOLUMEN  DE OPERACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL  DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1273818_1.pdf
+GFAMSA|27/01/2023|12:45|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE  GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1251039_1.pdf
+GFAMSA|27/04/2023|09:17|MOVIMIENTOS INUSITADOS EN EL MERCADO RELATIVOS AL PRECIO O VOLUMEN  DE OPERACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL  DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1274222_1.pdf
+GFAMSA|27/10/2022|14:06|Aviso de Extemporaneidad en la Entrega de Información|	https://www.bmv.com.mx/docs-pub/extempor/extempor_1228814_1.pdf
+GFAMSA|28/02/2023|13:15|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1258890_1.pdf
+GFAMSA|28/04/2022|17:05|Aviso de Extemporaneidad en la Entrega de Información|	https://www.bmv.com.mx/docs-pub/extempor/extempor_1183963_1.pdf
+GFAMSA|28/04/2023|09:19|MOVIMIENTOS INUSITADOS EN EL MERCADO RELATIVOS AL PRECIO O VOLUMEN  DE OPERACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL  DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1274934_1.pdf
+GFAMSA|28/10/2022|15:41|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1229461_1.pdf
+GFAMSA|30/01/2023|09:47|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1251277_1.pdf
+GFAMSA|30/03/2023|10:03|MOVIMIENTOS INUSITADOS EN LA NEGOCIACIÓN DE LOS VALORES|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1267036_1.pdf
+GFAMSA|30/12/2021|13:05|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1153969_1.pdf
+GFAMSA|31/01/2023|10:04|MOVIMIENTOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE GRUPO FAMSA, S.A.B. DE C.V.|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1251532_1.pdf
+GFAMSA|31/03/2023|09:01|MOVIMIENTOS INUSITADOS EN LA NEGOCIACIÓN DE LOS VALORES|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1267373_1.pdf
+GFAMSA||||
 GFINBUR|01/04/2024|07:30|Aviso al Público Inversionista|
 GFINBUR|01/04/2025|15:01|Aviso al Público Inversionista|
 GFINBUR|01/08/2023|15:00|Aviso al Público Inversionista|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1300519_1.pdf
@@ -2319,6 +2402,9 @@ LAMOSA|16/03/2023|11:28|Grupo Lamosa anuncia cambio en su Consejo de Administrac
 LAMOSA|16/03/2023|17:23|Nota Publicada en Medios sobre Inversiones en Grupo Lamosa|
 LAMOSA|16/07/2024|16:07|Grupo Lamosa recibe calificación de Moody´s|
 LAMOSA|16/08/2022|16:56|Movimientos inusitados en el precio de la acción|
+LAMOSA|16/12/2026|13:01|HR Ratings ratificó las calificaciones de HR AA+ con Perspectiva Estable y HR1 para Grupo Lamosa. Asimismo, ratificó la calificación de HR BBB- (G) con Perspectiva Estable para Grupo Lamosa|	https://www.bmv.com.mx/docs-pub/eventoca/eventoca_1612744_1.pdf
+LAMOSA|16/12/2026|13:08|HR Ratings ratificó la calificación de HR AA+ con Perspectiva Estable para la emisión LAMOSA 19 de Grupo Lamosa|	https://www.bmv.com.mx/docs-pub/eventoca/eventoca_1612746_1.pdf
+LAMOSA|16/12/2026|13:15|HR Ratings ratificó la calificación de HR BBB- (G) con Perspectiva Estable para las Notas Senior de Grupo Lamosa|	https://www.bmv.com.mx/docs-pub/eventoca/eventoca_1612747_1.pdf
 LAMOSA|17/03/2022|18:57|Grupo Lamosa anuncia cambio en su Consejo de Administración|
 LAMOSA|17/08/2022|12:42|MOVIMIENTOS INSUSITADOS EN EL PRECIO DE LA ACCION|
 LAMOSA|18/07/2024|15:48|Moody's Local México asigna calificación de deuda de largo plazo de AA+.mx a los certificados bursátiles LAMOSA 19 |	https://www.bmv.com.mx/docs-pub/eventoca/eventoca_1392492_1.pdf
