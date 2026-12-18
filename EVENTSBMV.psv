@@ -458,6 +458,7 @@ BOLSA|17/11/2021|17:12|BMV se incorpora a la muestra del Índice Dow Jones Susta
 BOLSA|18/04/2023|16:30|Ratificación anual del Despacho de Auditoría Externa de la Sociedad y de sus empresas filiales|
 BOLSA|18/10/2022|16:19|Designación de Consejero Provisional|
 BOLSA|18/10/2023|17:24|Aclaración sobre el Volumen de Operaciones del día de hoy.|
+BOLSA|18/12/2026|18:19|Aclaración sobre el Volumen de Operaciones del día de hoy|
 BOLSA|19/03/2026|16:35|Suspensión de la Sesión de Remate.|
 BOLSA|19/06/2026|18:11|Aclaración sobre el Volumen de Operaciones del día de hoy|
 BOLSA|19/07/2022|16:02|Ratificación anual del Despacho de Auditoría Externa de la Sociedad y de sus empresas filiales.|
@@ -2083,6 +2084,7 @@ HOMEX|31/10/2024|13:51|MOVIMIENTO DE LA ACCIÓN|
 HOMEX||||
 ICH|12/01/2022|14:54|Variación en el precio de la acción de ICH|
 ICH|15/12/2023|17:26|precio de la accion.|
+ICH|18/12/2026|11:56|Precio por Acción|
 ICH|25/06/2021|16:52|VARIACIÓN EN EL PRECIO DE LA ACCIÓN|
 ICH|28/09/2022|10:26|precio de la acción|
 ICH|30/06/2021|12:32|VARIACIÓN EN EL PRECIO DE LA ACCIÓN DE ICH|
@@ -2358,6 +2360,7 @@ LACOMER|16/12/2025|12:03|APERTURA CITY MARKET SAN JOSÉ DEL CABO|https://www.bmv
 LACOMER|17/05/2023|15:22|Apertura La Comer del Valle|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1282397_2007-01_1.pdf
 LACOMER|18/08/2021|10:12|Apertura de City Market San Miguel Allende|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1122334_1.pdf
 LACOMER|18/08/2023|12:12|MOVIMIENTO DE LA ACCION|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1304478_2007-01_1.pdf
+LACOMER|18/12/2026|17:00|Movimientos de la Acción din recompras|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1613590_2007-01_1.pdf
 LACOMER|20/03/2026|14:34|MOVIMIENTOS DE LA ACCIÓN|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1542672_2007-01_1.pdf
 LACOMER|20/06/2025|14:09|Aclaración|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1473737_1.pdf
 LACOMER|20/06/2025|16:12|MOVIMIENTOS DE LA ACCIÓN|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1473794_1.pdf
@@ -2677,6 +2680,7 @@ MEGA|18/07/2022|08:39|Obtención del listado de valores de la Emisora en Bolsas 
 MEGA|18/09/2024|17:14|HR Ratings ratificó las calificaciones de HR AAA con Perspectiva Estable y HR+1 para Megacable|	https://www.bmv.com.mx/docs-pub/eventoca/eventoca_1406508_1.pdf
 MEGA|18/09/2024|17:21|HR Ratings ratificó la calificación de HR AAA con Perspectiva Estable para MEGA 22, MEGA 22-2, MEGA 24X y MEGA 24-2X de Megacable|	https://www.bmv.com.mx/docs-pub/eventoca/eventoca_1406518_1.pdf
 MEGA|18/10/2023|17:57|MOVIMIENTOS INUSITADOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE "MEGACABLE HOLDINGS, S.A.B. DE C.V.", SERIE "CPO".|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1317396_1.pdf
+MEGA|18/12/2026|15:42|MOVIMIENTOS INUSITADOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE "MEGACABLE  HOLDINGS, S.A.B. DE C.V.", SERIE "CPO"|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1613578_1.pdf
 MEGA|19/05/2022|17:03|Movimientos inusitados en el mercado relativos al precio o volumen de operación de sus valores|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1192028_1.pdf
 MEGA|19/05/2025|21:31|Fitch Afirma Calificación de Megacable en 'AAA(mex)'; Perspectiva Estable|	https://www.bmv.com.mx/docs-pub/eventoca/eventoca_1466092_1.pdf
 MEGA|20/06/2025|15:59|MOVIMIENTOS INUSITADOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DEL CAPITAL SOCIAL DE "MEGACABLE HOLDINGS, S.A.B. DE C.V.", SERIE "CPO".|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1473791_1.pdf
@@ -3818,6 +3822,7 @@ VESTA|18/03/2023|13:54|Movimientos inusitados en la negociación de los valores 
 VESTA|18/05/2026|14:46|VESTA ANUNCIA CIERRE DE OFERTA PUBLICA PRIMARIA SUBSECUENTE|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1560730_1.pdf
 VESTA|18/09/2023|15:15|MONVIMIENTOS INUSITADOS|
 VESTA|18/12/2024|17:55|VESTA ANUNCIA EL CIERRE DE UN CRÉDITO SINDICADO SUSTENTABLE POR US$ 545 MILLONES VF|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1427937_1.pdf
+VESTA|18/12/2026|18:01|Movimientos inusitados en la negociación de los valores representativos del capital social de Vesta, serie única|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1613662_1.pdf
 VESTA|19/03/2024|08:49|Movimientos inusitados en la negociación de los valores representativos del capital social de Vesta, serie única|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1356185_1.pdf
 VESTA|19/04/2022|15:06|VESTA ANUNCIA INVERSIÓN EN TIJUANA DE HASTA 101 MILLONES DE DÓLARES EN SU NUEVO VESTA PARK MEGA REGION|https://www.bmv.com.mx/docs-pub/eventemi/eventemi_1180431_1.pdf
 VESTA|19/09/2025|19:01|MOVIMIENTSO INUSITADOS SEPTIEMBRE 2025|
